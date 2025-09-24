@@ -1,0 +1,2235 @@
+INÍCIO DA SIMULAÇÃO DO SISTEMA OPERACIONAL
+
+
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=94, CP=95, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=569, CP=570, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=211, CP=212, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=128, CP=129, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=15, CP=16, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=77, CP=78, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=26, CP=27, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=77, CP=78, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=106, CP=107, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=30, CP=31, EP=BLOQUEADO, NES=1, N_CPU=1}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=211, CP=212, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=372, CP=373, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=441, CP=442, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=131, CP=132, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=458, CP=459, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=138, CP=139, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=138, CP=139, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=70, CP=71, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=101, CP=102, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=175, CP=176, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=191, CP=192, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=640, CP=641, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=497, CP=498, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=702, CP=703, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=517, CP=518, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=778, CP=779, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=89, CP=90, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=720, CP=721, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=303, CP=304, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=201, CP=202, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=96, CP=97, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=318, CP=319, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=32, CP=33, EP=BLOQUEADO, NES=2, N_CPU=2}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=402, CP=403, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=938, CP=939, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=280, CP=281, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=83, CP=84, EP=BLOQUEADO, NES=3, N_CPU=3}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=213, CP=214, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=223, CP=224, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=853, CP=854, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=387, CP=388, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=374, CP=375, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=129, CP=130, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=678, CP=679, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=216, CP=217, EP=BLOQUEADO, NES=4, N_CPU=4}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=333, CP=334, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=172, CP=173, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=862, CP=863, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=482, CP=483, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=405, CP=406, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=1493, CP=1494, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=366, CP=367, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=273, CP=274, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=849, CP=850, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=622, CP=623, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=877, CP=878, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=775, CP=776, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=1644, CP=1645, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=525, CP=526, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=890, CP=891, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=469, CP=470, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=780, CP=781, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=219, CP=220, EP=BLOQUEADO, NES=5, N_CPU=5}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=796, CP=797, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1055, CP=1056, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=694, CP=695, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1438, CP=1439, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2001, CP=2002, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=750, CP=751, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=814, CP=815, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2043, CP=2044, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=904, CP=905, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=370, CP=371, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=852, CP=853, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=902, CP=903, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=251, CP=252, EP=BLOQUEADO, NES=6, N_CPU=6}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=908, CP=909, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1450, CP=1451, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1064, CP=1065, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=929, CP=930, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1100, CP=1101, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=268, CP=269, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=923, CP=924, EP=BLOQUEADO, NES=7, N_CPU=7}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=933, CP=934, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1592, CP=1593, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=1300, CP=1301, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=851, CP=852, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1093, CP=1094, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=1107, CP=1108, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=984, CP=985, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=517, CP=518, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1125, CP=1126, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=1609, CP=1610, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=421, CP=422, EP=BLOQUEADO, NES=8, N_CPU=8}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=1154, CP=1155, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1599, CP=1600, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=941, CP=942, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=514, CP=515, EP=BLOQUEADO, NES=9, N_CPU=9}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1277, CP=1278, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1190, CP=1191, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=1849, CP=1850, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2377, CP=2378, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1356, CP=1357, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=535, CP=536, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=980, CP=981, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1464, CP=1465, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1194, CP=1195, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=539, CP=540, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=1477, CP=1478, EP=BLOQUEADO, NES=10, N_CPU=10}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=1864, CP=1865, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=993, CP=994, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1482, CP=1483, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=572, CP=573, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1362, CP=1363, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1204, CP=1205, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=1996, CP=1997, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2027, CP=2028, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=605, CP=606, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2164, CP=2165, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1606, CP=1607, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1773, CP=1774, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=1645, CP=1646, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=664, CP=665, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2535, CP=2536, EP=BLOQUEADO, NES=11, N_CPU=11}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=1823, CP=1824, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=644, CP=645, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1265, CP=1266, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1637, CP=1638, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2224, CP=2225, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2698, CP=2699, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=2343, CP=2344, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=763, CP=764, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1861, CP=1862, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=2487, CP=2488, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=756, CP=757, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=1766, CP=1767, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=1980, CP=1981, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3054, CP=3055, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=764, CP=765, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2006, CP=2007, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2581, CP=2582, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=774, CP=775, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=857, CP=858, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3082, CP=3083, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3127, CP=3128, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1395, CP=1396, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=861, CP=862, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3225, CP=3226, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1008, CP=1009, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1401, CP=1402, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1277, CP=1278, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1094, CP=1095, EP=BLOQUEADO, NES=12, N_CPU=12}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1405, CP=1406, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1304, CP=1305, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3230, CP=3231, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1456, CP=1457, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2013, CP=2014, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1111, CP=1112, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2646, CP=2647, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1174, CP=1175, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3626, CP=3627, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1174, CP=1175, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1336, CP=1337, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2083, CP=2084, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=3860, CP=3861, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2719, CP=2720, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4108, CP=4109, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1184, CP=1185, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2421, CP=2422, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2745, CP=2746, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 3
+EXECUTANDO=>BLOQUEADO
+Processo{PID=3, TP=2907, CP=2908, EP=BLOQUEADO, NES=13, N_CPU=13}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=879, CP=880, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2087, CP=2088, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1373, CP=1374, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2492, CP=2493, EP=BLOQUEADO, NES=14, N_CPU=14}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1606, CP=1607, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1073, CP=1074, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1366, CP=1367, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2218, CP=2219, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2763, CP=2764, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4150, CP=4151, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2638, CP=2639, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1827, CP=1828, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1409, CP=1410, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1531, CP=1532, EP=BLOQUEADO, NES=15, N_CPU=15}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1942, CP=1943, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1092, CP=1093, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=2913, CP=2914, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1740, CP=1741, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2782, CP=2783, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1551, CP=1552, EP=BLOQUEADO, NES=16, N_CPU=16}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1952, CP=1953, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2907, CP=2908, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1977, CP=1978, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1189, CP=1190, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1285, CP=1286, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3175, CP=3176, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4169, CP=4170, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=2971, CP=2972, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1320, CP=1321, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1782, CP=1783, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3016, CP=3017, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1380, CP=1381, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=1852, CP=1853, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2227, CP=2228, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3069, CP=3070, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1414, CP=1415, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=1988, CP=1989, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1675, CP=1676, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2092, CP=2093, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2172, CP=2173, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1695, CP=1696, EP=BLOQUEADO, NES=17, N_CPU=17}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2317, CP=2318, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3182, CP=3183, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=1837, CP=1838, EP=BLOQUEADO, NES=18, N_CPU=18}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1679, CP=1680, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2053, CP=2054, EP=BLOQUEADO, NES=19, N_CPU=19}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3348, CP=3349, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2188, CP=2189, EP=BLOQUEADO, NES=20, N_CPU=20}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3089, CP=3090, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3383, CP=3384, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2287, CP=2288, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1805, CP=1806, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2320, CP=2321, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2334, CP=2335, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2063, CP=2064, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4182, CP=4183, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2234, CP=2235, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4231, CP=4232, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1430, CP=1431, EP=BLOQUEADO, NES=21, N_CPU=21}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2368, CP=2369, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2071, CP=2072, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2270, CP=2271, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2376, CP=2377, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3124, CP=3125, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2403, CP=2404, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4257, CP=4258, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2290, CP=2291, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1961, CP=1962, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2293, CP=2294, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2556, CP=2557, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3478, CP=3479, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4300, CP=4301, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1502, CP=1503, EP=BLOQUEADO, NES=22, N_CPU=22}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3236, CP=3237, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3575, CP=3576, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3238, CP=3239, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2624, CP=2625, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2584, CP=2585, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3595, CP=3596, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2092, CP=2093, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3442, CP=3443, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2162, CP=2163, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2749, CP=2750, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4427, CP=4428, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2178, CP=2179, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=1996, CP=1997, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2501, CP=2502, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4553, CP=4554, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1653, CP=1654, EP=BLOQUEADO, NES=23, N_CPU=23}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1751, CP=1752, EP=BLOQUEADO, NES=24, N_CPU=24}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2249, CP=2250, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=2057, CP=2058, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2809, CP=2810, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4628, CP=4629, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=2429, CP=2430, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2829, CP=2830, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3602, CP=3603, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2282, CP=2283, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=2799, CP=2800, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2723, CP=2724, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2832, CP=2833, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2538, CP=2539, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1937, CP=1938, EP=BLOQUEADO, NES=25, N_CPU=25}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3533, CP=3534, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2336, CP=2337, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2853, CP=2854, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3583, CP=3584, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2360, CP=2361, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=2882, CP=2883, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=2908, CP=2909, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3663, CP=3664, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3806, CP=3807, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=2966, CP=2967, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3000, CP=3001, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1952, CP=1953, EP=BLOQUEADO, NES=26, N_CPU=26}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4758, CP=4759, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 6
+EXECUTANDO=>BLOQUEADO
+Processo{PID=6, TP=1998, CP=1999, EP=BLOQUEADO, NES=27, N_CPU=27}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3686, CP=3687, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2719, CP=2720, EP=BLOQUEADO, NES=28, N_CPU=28}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3826, CP=3827, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=3061, CP=3062, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4911, CP=4912, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=3314, CP=3315, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3020, CP=3021, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2886, CP=2887, EP=BLOQUEADO, NES=29, N_CPU=29}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3175, CP=3176, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=4991, CP=4992, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3781, CP=3782, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2380, CP=2381, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=3652, CP=3653, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3840, CP=3841, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5091, CP=5092, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 4
+EXECUTANDO=>BLOQUEADO
+Processo{PID=4, TP=2996, CP=2997, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3306, CP=3307, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=3906, CP=3907, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5103, CP=5104, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=3819, CP=3820, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5141, CP=5142, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5459, CP=5460, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5487, CP=5488, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3317, CP=3318, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5541, CP=5542, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3863, CP=3864, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2418, CP=2419, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2832, CP=2833, EP=BLOQUEADO, NES=30, N_CPU=30}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5562, CP=5563, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=3825, CP=3826, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=2998, CP=2999, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5622, CP=5623, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2457, CP=2458, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3324, CP=3325, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5645, CP=5646, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3904, CP=3905, EP=BLOQUEADO, NES=31, N_CPU=31}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4022, CP=4023, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4051, CP=4052, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4027, CP=4028, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4165, CP=4166, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3054, CP=3055, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=3960, CP=3961, EP=BLOQUEADO, NES=32, N_CPU=32}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2592, CP=2593, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4306, CP=4307, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2799, CP=2800, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4116, CP=4117, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3111, CP=3112, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3445, CP=3446, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3148, CP=3149, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3447, CP=3448, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4261, CP=4262, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4341, CP=4342, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3196, CP=3197, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5817, CP=5818, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=2918, CP=2919, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3199, CP=3200, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5919, CP=5920, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4342, CP=4343, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3222, CP=3223, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5928, CP=5929, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4005, CP=4006, EP=BLOQUEADO, NES=33, N_CPU=33}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4438, CP=4439, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4063, CP=4064, EP=BLOQUEADO, NES=34, N_CPU=34}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3196, CP=3197, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4483, CP=4484, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=5948, CP=5949, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3667, CP=3668, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3491, CP=3492, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4079, CP=4080, EP=BLOQUEADO, NES=35, N_CPU=35}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3225, CP=3226, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6043, CP=6044, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4507, CP=4508, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3699, CP=3700, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3240, CP=3241, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=4615, CP=4616, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3573, CP=3574, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4156, CP=4157, EP=BLOQUEADO, NES=36, N_CPU=36}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5098, CP=5099, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4732, CP=4733, EP=BLOQUEADO, NES=37, N_CPU=37}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3749, CP=3750, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3592, CP=3593, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4280, CP=4281, EP=BLOQUEADO, NES=40, N_CPU=40}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3294, CP=3295, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5102, CP=5103, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3871, CP=3872, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4451, CP=4452, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=3882, CP=3883, EP=BLOQUEADO, NES=41, N_CPU=41}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3883, CP=3884, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3392, CP=3393, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4525, CP=4526, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6110, CP=6111, EP=BLOQUEADO, NES=52, N_CPU=52}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4043, CP=4044, EP=BLOQUEADO, NES=42, N_CPU=42}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=3998, CP=3999, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4580, CP=4581, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4753, CP=4754, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6313, CP=6314, EP=BLOQUEADO, NES=53, N_CPU=53}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5449, CP=5450, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3447, CP=3448, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5480, CP=5481, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4784, CP=4785, EP=BLOQUEADO, NES=38, N_CPU=38}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5639, CP=5640, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4079, CP=4080, EP=BLOQUEADO, NES=43, N_CPU=43}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4080, CP=4081, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3484, CP=3485, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5694, CP=5695, EP=BLOQUEADO, NES=52, N_CPU=52}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4105, CP=4106, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4867, CP=4868, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6332, CP=6333, EP=BLOQUEADO, NES=54, N_CPU=54}
+============== TrocaDeContexto ===============
+PROCESSO 7
+EXECUTANDO=>BLOQUEADO
+Processo{PID=7, TP=4867, CP=4868, EP=BLOQUEADO, NES=39, N_CPU=39}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4124, CP=4125, EP=BLOQUEADO, NES=44, N_CPU=44}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4135, CP=4136, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5762, CP=5763, EP=BLOQUEADO, NES=53, N_CPU=53}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4956, CP=4957, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6345, CP=6346, EP=BLOQUEADO, NES=55, N_CPU=55}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4237, CP=4238, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3551, CP=3552, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4328, CP=4329, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=4986, CP=4987, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6631, CP=6632, EP=BLOQUEADO, NES=56, N_CPU=56}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5783, CP=5784, EP=BLOQUEADO, NES=54, N_CPU=54}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6719, CP=6720, EP=BLOQUEADO, NES=57, N_CPU=57}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3608, CP=3609, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4335, CP=4336, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5007, CP=5008, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6812, CP=6813, EP=BLOQUEADO, NES=58, N_CPU=58}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3767, CP=3768, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5982, CP=5983, EP=BLOQUEADO, NES=55, N_CPU=55}
+============== TrocaDeContexto ===============
+PROCESSO 8
+EXECUTANDO=>BLOQUEADO
+Processo{PID=8, TP=3941, CP=3942, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4384, CP=4385, EP=BLOQUEADO, NES=52, N_CPU=52}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=5995, CP=5996, EP=BLOQUEADO, NES=56, N_CPU=56}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4641, CP=4642, EP=BLOQUEADO, NES=53, N_CPU=53}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5047, CP=5048, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6091, CP=6092, EP=BLOQUEADO, NES=57, N_CPU=57}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4699, CP=4700, EP=BLOQUEADO, NES=54, N_CPU=54}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5105, CP=5106, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4216, CP=4217, EP=BLOQUEADO, NES=45, N_CPU=45}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4323, CP=4324, EP=BLOQUEADO, NES=46, N_CPU=46}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=6957, CP=6958, EP=BLOQUEADO, NES=59, N_CPU=59}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7028, CP=7029, EP=BLOQUEADO, NES=60, N_CPU=60}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4333, CP=4334, EP=BLOQUEADO, NES=47, N_CPU=47}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4780, CP=4781, EP=BLOQUEADO, NES=55, N_CPU=55}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7113, CP=7114, EP=BLOQUEADO, NES=61, N_CPU=61}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6103, CP=6104, EP=BLOQUEADO, NES=58, N_CPU=58}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5208, CP=5209, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4414, CP=4415, EP=BLOQUEADO, NES=48, N_CPU=48}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4425, CP=4426, EP=BLOQUEADO, NES=49, N_CPU=49}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5222, CP=5223, EP=BLOQUEADO, NES=52, N_CPU=52}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7178, CP=7179, EP=BLOQUEADO, NES=62, N_CPU=62}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6222, CP=6223, EP=BLOQUEADO, NES=59, N_CPU=59}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4789, CP=4790, EP=BLOQUEADO, NES=56, N_CPU=56}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7353, CP=7354, EP=BLOQUEADO, NES=63, N_CPU=63}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7365, CP=7366, EP=BLOQUEADO, NES=64, N_CPU=64}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7483, CP=7484, EP=BLOQUEADO, NES=65, N_CPU=65}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4550, CP=4551, EP=BLOQUEADO, NES=50, N_CPU=50}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5324, CP=5325, EP=BLOQUEADO, NES=53, N_CPU=53}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7564, CP=7565, EP=BLOQUEADO, NES=66, N_CPU=66}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6429, CP=6430, EP=BLOQUEADO, NES=60, N_CPU=60}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4563, CP=4564, EP=BLOQUEADO, NES=51, N_CPU=51}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4818, CP=4819, EP=BLOQUEADO, NES=57, N_CPU=57}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5333, CP=5334, EP=BLOQUEADO, NES=54, N_CPU=54}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6849, CP=6850, EP=BLOQUEADO, NES=61, N_CPU=61}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4958, CP=4959, EP=BLOQUEADO, NES=58, N_CPU=58}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7566, CP=7567, EP=BLOQUEADO, NES=67, N_CPU=67}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6909, CP=6910, EP=BLOQUEADO, NES=62, N_CPU=62}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=4984, CP=4985, EP=BLOQUEADO, NES=52, N_CPU=52}
+============== TrocaDeContexto ===============
+PROCESSO 1
+EXECUTANDO=>BLOQUEADO
+Processo{PID=1, TP=4986, CP=4987, EP=BLOQUEADO, NES=59, N_CPU=59}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=6984, CP=6985, EP=BLOQUEADO, NES=63, N_CPU=63}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5108, CP=5109, EP=BLOQUEADO, NES=53, N_CPU=53}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5146, CP=5147, EP=BLOQUEADO, NES=54, N_CPU=54}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=7218, CP=7219, EP=BLOQUEADO, NES=64, N_CPU=64}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7567, CP=7568, EP=BLOQUEADO, NES=68, N_CPU=68}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=7746, CP=7747, EP=BLOQUEADO, NES=65, N_CPU=65}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5194, CP=5195, EP=BLOQUEADO, NES=55, N_CPU=55}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7608, CP=7609, EP=BLOQUEADO, NES=69, N_CPU=69}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5475, CP=5476, EP=BLOQUEADO, NES=55, N_CPU=55}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7627, CP=7628, EP=BLOQUEADO, NES=70, N_CPU=70}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=7792, CP=7793, EP=BLOQUEADO, NES=66, N_CPU=66}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5213, CP=5214, EP=BLOQUEADO, NES=56, N_CPU=56}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7650, CP=7651, EP=BLOQUEADO, NES=71, N_CPU=71}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5334, CP=5335, EP=BLOQUEADO, NES=57, N_CPU=57}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7915, CP=7916, EP=BLOQUEADO, NES=72, N_CPU=72}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7921, CP=7922, EP=BLOQUEADO, NES=73, N_CPU=73}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8004, CP=8005, EP=BLOQUEADO, NES=67, N_CPU=67}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8016, CP=8017, EP=BLOQUEADO, NES=68, N_CPU=68}
+============== TrocaDeContexto ===============
+PROCESSO 5
+EXECUTANDO=>BLOQUEADO
+Processo{PID=5, TP=7934, CP=7935, EP=BLOQUEADO, NES=74, N_CPU=74}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8211, CP=8212, EP=BLOQUEADO, NES=69, N_CPU=69}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5373, CP=5374, EP=BLOQUEADO, NES=58, N_CPU=58}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5892, CP=5893, EP=BLOQUEADO, NES=56, N_CPU=56}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5469, CP=5470, EP=BLOQUEADO, NES=59, N_CPU=59}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8420, CP=8421, EP=BLOQUEADO, NES=70, N_CPU=70}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5634, CP=5635, EP=BLOQUEADO, NES=60, N_CPU=60}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=5943, CP=5944, EP=BLOQUEADO, NES=57, N_CPU=57}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8518, CP=8519, EP=BLOQUEADO, NES=71, N_CPU=71}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5795, CP=5796, EP=BLOQUEADO, NES=61, N_CPU=61}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6010, CP=6011, EP=BLOQUEADO, NES=58, N_CPU=58}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5937, CP=5938, EP=BLOQUEADO, NES=62, N_CPU=62}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8555, CP=8556, EP=BLOQUEADO, NES=72, N_CPU=72}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8679, CP=8680, EP=BLOQUEADO, NES=73, N_CPU=73}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=5951, CP=5952, EP=BLOQUEADO, NES=63, N_CPU=63}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6046, CP=6047, EP=BLOQUEADO, NES=59, N_CPU=59}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8683, CP=8684, EP=BLOQUEADO, NES=74, N_CPU=74}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6191, CP=6192, EP=BLOQUEADO, NES=60, N_CPU=60}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8826, CP=8827, EP=BLOQUEADO, NES=75, N_CPU=75}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6229, CP=6230, EP=BLOQUEADO, NES=61, N_CPU=61}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6314, CP=6315, EP=BLOQUEADO, NES=62, N_CPU=62}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8827, CP=8828, EP=BLOQUEADO, NES=76, N_CPU=76}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=8919, CP=8920, EP=BLOQUEADO, NES=77, N_CPU=77}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=6107, CP=6108, EP=BLOQUEADO, NES=64, N_CPU=64}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9007, CP=9008, EP=BLOQUEADO, NES=78, N_CPU=78}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6604, CP=6605, EP=BLOQUEADO, NES=63, N_CPU=63}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6634, CP=6635, EP=BLOQUEADO, NES=64, N_CPU=64}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9131, CP=9132, EP=BLOQUEADO, NES=79, N_CPU=79}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=6155, CP=6156, EP=BLOQUEADO, NES=65, N_CPU=65}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6660, CP=6661, EP=BLOQUEADO, NES=65, N_CPU=65}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6848, CP=6849, EP=BLOQUEADO, NES=66, N_CPU=66}
+============== TrocaDeContexto ===============
+PROCESSO 2
+EXECUTANDO=>BLOQUEADO
+Processo{PID=2, TP=6868, CP=6869, EP=BLOQUEADO, NES=67, N_CPU=67}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9191, CP=9192, EP=BLOQUEADO, NES=80, N_CPU=80}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9291, CP=9292, EP=BLOQUEADO, NES=81, N_CPU=81}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9356, CP=9357, EP=BLOQUEADO, NES=82, N_CPU=82}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=6171, CP=6172, EP=BLOQUEADO, NES=66, N_CPU=66}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9419, CP=9420, EP=BLOQUEADO, NES=83, N_CPU=83}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9533, CP=9534, EP=BLOQUEADO, NES=84, N_CPU=84}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=6284, CP=6285, EP=BLOQUEADO, NES=67, N_CPU=67}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9548, CP=9549, EP=BLOQUEADO, NES=85, N_CPU=85}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=6926, CP=6927, EP=BLOQUEADO, NES=68, N_CPU=68}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9613, CP=9614, EP=BLOQUEADO, NES=86, N_CPU=86}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9629, CP=9630, EP=BLOQUEADO, NES=87, N_CPU=87}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7139, CP=7140, EP=BLOQUEADO, NES=69, N_CPU=69}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9834, CP=9835, EP=BLOQUEADO, NES=88, N_CPU=88}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7148, CP=7149, EP=BLOQUEADO, NES=70, N_CPU=70}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9838, CP=9839, EP=BLOQUEADO, NES=89, N_CPU=89}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7155, CP=7156, EP=BLOQUEADO, NES=71, N_CPU=71}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7282, CP=7283, EP=BLOQUEADO, NES=72, N_CPU=72}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7328, CP=7329, EP=BLOQUEADO, NES=73, N_CPU=73}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7386, CP=7387, EP=BLOQUEADO, NES=74, N_CPU=74}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9861, CP=9862, EP=BLOQUEADO, NES=90, N_CPU=90}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7458, CP=7459, EP=BLOQUEADO, NES=75, N_CPU=75}
+============== TrocaDeContexto ===============
+PROCESSO 9
+EXECUTANDO=>BLOQUEADO
+Processo{PID=9, TP=9992, CP=9993, EP=BLOQUEADO, NES=91, N_CPU=91}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7565, CP=7566, EP=BLOQUEADO, NES=76, N_CPU=76}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7676, CP=7677, EP=BLOQUEADO, NES=77, N_CPU=77}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7682, CP=7683, EP=BLOQUEADO, NES=78, N_CPU=78}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7693, CP=7694, EP=BLOQUEADO, NES=79, N_CPU=79}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7828, CP=7829, EP=BLOQUEADO, NES=80, N_CPU=80}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7911, CP=7912, EP=BLOQUEADO, NES=81, N_CPU=81}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7935, CP=7936, EP=BLOQUEADO, NES=82, N_CPU=82}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=7996, CP=7997, EP=BLOQUEADO, NES=83, N_CPU=83}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8009, CP=8010, EP=BLOQUEADO, NES=84, N_CPU=84}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8103, CP=8104, EP=BLOQUEADO, NES=85, N_CPU=85}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8159, CP=8160, EP=BLOQUEADO, NES=86, N_CPU=86}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8255, CP=8256, EP=BLOQUEADO, NES=87, N_CPU=87}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8386, CP=8387, EP=BLOQUEADO, NES=88, N_CPU=88}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8412, CP=8413, EP=BLOQUEADO, NES=89, N_CPU=89}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8427, CP=8428, EP=BLOQUEADO, NES=90, N_CPU=90}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8728, CP=8729, EP=BLOQUEADO, NES=91, N_CPU=91}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8823, CP=8824, EP=BLOQUEADO, NES=92, N_CPU=92}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8846, CP=8847, EP=BLOQUEADO, NES=93, N_CPU=93}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8902, CP=8903, EP=BLOQUEADO, NES=94, N_CPU=94}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=8927, CP=8928, EP=BLOQUEADO, NES=95, N_CPU=95}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9041, CP=9042, EP=BLOQUEADO, NES=96, N_CPU=96}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9165, CP=9166, EP=BLOQUEADO, NES=97, N_CPU=97}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9227, CP=9228, EP=BLOQUEADO, NES=98, N_CPU=98}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9320, CP=9321, EP=BLOQUEADO, NES=99, N_CPU=99}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9402, CP=9403, EP=BLOQUEADO, NES=100, N_CPU=100}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9431, CP=9432, EP=BLOQUEADO, NES=101, N_CPU=101}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9489, CP=9490, EP=BLOQUEADO, NES=102, N_CPU=102}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9650, CP=9651, EP=BLOQUEADO, NES=103, N_CPU=103}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9737, CP=9738, EP=BLOQUEADO, NES=104, N_CPU=104}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9795, CP=9796, EP=BLOQUEADO, NES=105, N_CPU=105}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9892, CP=9893, EP=BLOQUEADO, NES=106, N_CPU=106}
+============== TrocaDeContexto ===============
+PROCESSO 0
+EXECUTANDO=>BLOQUEADO
+Processo{PID=0, TP=9934, CP=9935, EP=BLOQUEADO, NES=107, N_CPU=107}
